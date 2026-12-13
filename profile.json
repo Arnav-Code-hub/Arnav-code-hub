@@ -31,6 +31,10 @@
         "value": "App Development Intern @ Cresedence Consultancies · DSA in C"
       },
       {
+        "label": "Recent wins",
+        "value": "Internal SIH 2026 winners · Top 8 of 400+ teams at CodeRed CTF · Published patent application"
+      },
+      {
         "label": "Core CS",
         "value": "Data Structures & Algorithms"
       },
@@ -110,21 +114,42 @@
       "icon": "star"
     },
     {
-      "title": "SMART INDIA HACKATHON",
-      "role": "Chatbot Developer · Phone Interface",
-      "when": "SIH",
-      "status": "HACKATHON",
-      "desc": "Developed the chatbot for my team's phone interface.",
-      "icon": "banner"
+      "title": "OCULAR BURNOUT DETECTOR",
+      "role": "Co-inventor · Indian patent application 202621087561 A",
+      "when": "OCT 2026",
+      "status": "PATENT PUBLISHED",
+      "desc": "Blink-tracking eyewear with an infrared sensor, BLE and a web app that warns about eye strain.",
+      "icon": "blossom"
     }
   ],
   "honors": [
     {
+      "title": "HACKTOBER HACKDAYS",
+      "sub": "Top 40 Finalist Team · SheBuilds",
+      "when": "OCT 2026",
+      "desc": "Reached the grand finale on 31 October 2026.",
+      "icon": "banner"
+    },
+    {
       "title": "WEBVERSE HACKATHON",
-      "sub": "2nd Place · Modern College",
-      "when": "2ND",
-      "desc": "Placed second at the Webverse hackathon organised by Modern College.",
+      "sub": "2nd Place · Code Catalyst, MESCOE Pune",
+      "when": "SEP 2026",
+      "desc": "Placed second with Team Real Spidey on 19 September 2026.",
       "icon": "seal"
+    },
+    {
+      "title": "INTERNAL SMART INDIA HACKATHON",
+      "sub": "Winners · VIT Pune",
+      "when": "SEP 2026",
+      "desc": "Won the internal round with Team Admiral.",
+      "icon": "coin"
+    },
+    {
+      "title": "CODERED 2026 CTF",
+      "sub": "Top 8 of 400+ Teams · IEEE NITK",
+      "when": "JUL 2026",
+      "desc": "Capture the flag competition by CompSoc, IEEE NITK Student Branch.",
+      "icon": "sword"
     }
   ],
   "contact": {
@@ -134,6 +159,16 @@
         "kind": "github",
         "label": "@Arnav-Code-hub",
         "url": "https://github.com/Arnav-Code-hub"
+      },
+      {
+        "kind": "linkedin",
+        "label": "arnav-agarwal",
+        "url": "https://www.linkedin.com/in/arnav-agarwal-727323375"
+      },
+      {
+        "kind": "email",
+        "label": "arnav.link.git@gmail.com",
+        "url": "mailto:arnav.link.git@gmail.com"
       }
     ]
   },

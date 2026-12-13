@@ -19,6 +19,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 | **Class** | Software Developer · Android & Web |
 | **Guild** | Information Technology, Vishwakarma Institute of Technology (VIT), Pune · 2025 – 2029 |
 | **Current quests** | App Development Intern @ Cresedence Consultancies · DSA in C |
+| **Recent wins** | Internal SIH 2026 winners · Top 8 of 400+ teams at CodeRed CTF · Published patent application |
 | **Core CS** | Data Structures & Algorithms |
 | **Home** | Pune, India |
 
@@ -81,7 +82,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 - **CRESEDENCE CONSULTANCIES** · App Development Intern · Building apps as an app development intern.
-- **SMART INDIA HACKATHON** · Chatbot Developer · Phone Interface · Developed the chatbot for my team's phone interface.
+- **OCULAR BURNOUT DETECTOR** · Co-inventor · Indian patent application 202621087561 A · Blink-tracking eyewear with an infrared sensor, BLE and a web app that warns about eye strain.
 
 <p align="center">
   <img src="./assets/headers/honors.svg" alt="HONORS: WALL OF VICTORIES" width="100%"/>
@@ -91,7 +92,10 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
   <img src="./assets/honors.svg" alt="Honors" width="100%"/>
 </p>
 
-- **WEBVERSE HACKATHON** · 2nd Place · Modern College · Placed second at the Webverse hackathon organised by Modern College.
+- **HACKTOBER HACKDAYS** · Top 40 Finalist Team · SheBuilds · Reached the grand finale on 31 October 2026.
+- **WEBVERSE HACKATHON** · 2nd Place · Code Catalyst, MESCOE Pune · Placed second with Team Real Spidey on 19 September 2026.
+- **INTERNAL SMART INDIA HACKATHON** · Winners · VIT Pune · Won the internal round with Team Admiral.
+- **CODERED 2026 CTF** · Top 8 of 400+ Teams · IEEE NITK · Capture the flag competition by CompSoc, IEEE NITK Student Branch.
 
 <p align="center">
   <img src="./assets/divider-slash.svg" alt="Divider" width="100%"/>
@@ -106,7 +110,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arnav-Code-hub"><img src="./assets/btn-github.svg" alt="github" height="44"/></a>
+  <a href="https://github.com/Arnav-Code-hub"><img src="./assets/btn-github.svg" alt="github" height="44"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/arnav-agarwal-727323375"><img src="./assets/btn-linkedin.svg" alt="linkedin" height="44"/></a>&nbsp;&nbsp;<a href="mailto:arnav.link.git@gmail.com"><img src="./assets/btn-email.svg" alt="email" height="44"/></a>
 </p>
 
 <p align="center">
