@@ -56,7 +56,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 <p align="center">
-  <img src="./assets/warmap.svg" alt="Contribution calendar: 384 contributions in the last year" width="100%"/>
+  <img src="./assets/warmap.svg" alt="Contribution calendar: 388 contributions in the last year" width="100%"/>
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 <p align="center">
-  <img src="./assets/record.svg" alt="384 contributions, 68 active days, best day 25, longest streak 11" width="100%"/>
+  <img src="./assets/record.svg" alt="388 contributions, 69 active days, best day 25, longest streak 11" width="100%"/>
 </p>
 
 > The war map and battle record are drawn from the real contribution calendar by `scripts/sync.mjs` and redrawn every day by a scheduled workflow.
