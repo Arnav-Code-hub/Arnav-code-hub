@@ -1297,7 +1297,9 @@ function contact() {
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b4a9a"/><stop offset="0.5" stop-color="#6a4a9a"/><stop offset="1" stop-color="#2a6a8a"/></linearGradient>
     <linearGradient id="beak" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a3b42"/><stop offset="1" stop-color="#121216"/></linearGradient>`;
   const c = profile.contact;
-  const handles = c.links.map((l) => `${l.kind.toUpperCase()}  ${l.label}`).join("   ·   ");
+  // Three handles fit on a line; any more go on a second line.
+  const handleText = c.links.map((l) => `${l.kind.toUpperCase()}  ${l.label}`);
+  const handleLines = [handleText.slice(0, 3), handleText.slice(3)].filter((l) => l.length).map((l) => l.join("   ·   "));
   const body = `${card(1, 1, W - 2, H - 2)}
     <!-- Wind streaks behind the crow -->
     <g stroke="#6b5f50" stroke-width="1.6" stroke-linecap="round" opacity="0.5">
@@ -1310,7 +1312,7 @@ function contact() {
     </g>
     <text x="300" y="82" ${T_SERIF} font-size="34" font-weight="700" letter-spacing="6" fill="#1b1714">SEND A CROW</text>
     <text x="300" y="116" ${T_SERIF} font-size="17" fill="#3a302a">${esc(c.message)}</text>
-    <text x="300" y="150" ${T_SERIF} font-size="14" letter-spacing="2" fill="#a3241b">${esc(handles)}</text>
+    ${handleLines.map((line, i) => `<text x="300" y="${150 + i * 24}" ${T_SERIF} font-size="14" letter-spacing="2" fill="#a3241b">${esc(line)}</text>`).join("\n    ")}
     ${Array.from({ length: 4 }, (_, i) => `<g transform="translate(${1060 + i * 30} ${50 + (i % 2) * 30})"><path d="${petal(12)}" fill="${i % 2 ? "#c24a62" : "#e88a9c"}"><animateTransform attributeName="transform" type="rotate" values="0 6 0;30 6 0;0 6 0" dur="${3 + i}s" repeatCount="indefinite"/></path></g>`).join("")}`;
   return svgDoc(W, H, body, eyeDef);
 }

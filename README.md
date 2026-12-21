@@ -22,6 +22,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 | **Recent wins** | Internal SIH 2026 winners · Top 8 of 400+ teams at CodeRed CTF · Published patent application |
 | **Core CS** | Data Structures & Algorithms |
 | **Home** | Pune, India |
+| **Portfolio** | [portfolio-henna-five-98.vercel.app](https://portfolio-henna-five-98.vercel.app) |
 
 <p align="center">
   <img src="./assets/divider-slash.svg" alt="Divider" width="100%"/>
@@ -110,7 +111,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arnav-Code-hub"><img src="./assets/btn-github.svg" alt="github" height="44"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/arnav-agarwal-727323375"><img src="./assets/btn-linkedin.svg" alt="linkedin" height="44"/></a>&nbsp;&nbsp;<a href="mailto:arnav.link.git@gmail.com"><img src="./assets/btn-email.svg" alt="email" height="44"/></a>
+  <a href="https://github.com/Arnav-Code-hub"><img src="./assets/btn-github.svg" alt="github" height="44"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/arnav-agarwal-727323375"><img src="./assets/btn-linkedin.svg" alt="linkedin" height="44"/></a>&nbsp;&nbsp;<a href="mailto:arnav.link.git@gmail.com"><img src="./assets/btn-email.svg" alt="email" height="44"/></a>&nbsp;&nbsp;<a href="https://portfolio-henna-five-98.vercel.app"><img src="./assets/btn-portfolio.svg" alt="portfolio" height="44"/></a>
 </p>
 
 <p align="center">

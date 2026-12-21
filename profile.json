@@ -41,6 +41,10 @@
       {
         "label": "Home",
         "value": "Pune, India"
+      },
+      {
+        "label": "Portfolio",
+        "value": "[portfolio-henna-five-98.vercel.app](https://portfolio-henna-five-98.vercel.app)"
       }
     ]
   },
@@ -169,6 +173,11 @@
         "kind": "email",
         "label": "arnav.link.git@gmail.com",
         "url": "mailto:arnav.link.git@gmail.com"
+      },
+      {
+        "kind": "portfolio",
+        "label": "portfolio-henna-five-98.vercel.app",
+        "url": "https://portfolio-henna-five-98.vercel.app"
       }
     ]
   },
