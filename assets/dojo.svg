@@ -212,9 +212,9 @@
         </rect></clipPath>
         <g clip-path="url(#ln2)"><path d="M21 85 l6 -4 l6 4 l-6 4Z" fill="#a3241b"/><text x="36" y="89" font-family="Georgia,'Times New Roman',serif" font-size="12" font-weight="700" letter-spacing="4" fill="#a3241b">STATUS</text></g>
         <clipPath id="ln3"><rect x="18" y="92" width="0" height="24">
-          <animate attributeName="width" values="0;0;289.2;289.2" keyTimes="0;0.31;0.36;1" dur="12s" repeatCount="indefinite"/>
+          <animate attributeName="width" values="0;0;260.4;260.4" keyTimes="0;0.31;0.36;1" dur="12s" repeatCount="indefinite"/>
         </rect></clipPath>
-        <g clip-path="url(#ln3)"><text x="36" y="110" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="17" fill="#1b1714">app dev intern @ cresedence</text></g>
+        <g clip-path="url(#ln3)"><text x="36" y="110" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="17" fill="#1b1714">intern @ credence · done</text></g>
         <clipPath id="ln4"><rect x="18" y="120" width="0" height="24">
           <animate attributeName="width" values="0;0;142;142" keyTimes="0;0.38;0.43;1" dur="12s" repeatCount="indefinite"/>
         </rect></clipPath>

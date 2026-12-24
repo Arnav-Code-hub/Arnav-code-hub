@@ -16,7 +16,7 @@
     "repos": 9
   },
   "origin": {
-    "bio": "I build Android apps and modern web experiences, from an encrypted safety vault in Kotlin to a 3D outfit recommender in Next.js. Right now I'm an app development intern, and I sharpen my fundamentals with DSA in C, one problem at a time.",
+    "bio": "I build Android apps and modern web experiences, from an encrypted safety vault in Kotlin to a 3D outfit recommender in Next.js. I just finished a six-month internship on smart factory automation at Credence Consultants, and I sharpen my fundamentals with DSA in C, one problem at a time.",
     "table": [
       {
         "label": "Class",
@@ -28,7 +28,11 @@
       },
       {
         "label": "Current quests",
-        "value": "App Development Intern @ Cresedence Consultancies · DSA in C"
+        "value": "App Dev Co-Head @ AWS Student Builder Group, VIT Pune · DSA in C"
+      },
+      {
+        "label": "Internship",
+        "value": "Smart Factory Automation @ Credence Consultants, Pune · Jun – Dec 2026"
       },
       {
         "label": "Recent wins",
@@ -103,18 +107,18 @@
       "> whoami",
       "arnav · vit pune · it '29",
       "> status",
-      "app dev intern @ cresedence",
+      "intern @ credence · done",
       "> git push",
       "★ quest complete"
     ]
   },
   "path": [
     {
-      "title": "CRESEDENCE CONSULTANCIES",
-      "role": "App Development Intern",
-      "when": "NOW",
-      "status": "NOW PLAYING",
-      "desc": "Building apps as an app development intern.",
+      "title": "CREDENCE CONSULTANTS",
+      "role": "Intern · Smart Factory Automation",
+      "when": "JUN – DEC 2026",
+      "status": "JUN – DEC 2026",
+      "desc": "Six-month internship at a lean manufacturing consultancy, completed 24 December 2026.",
       "icon": "star"
     },
     {

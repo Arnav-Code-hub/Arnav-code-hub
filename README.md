@@ -12,13 +12,14 @@
   <img src="./assets/headers/origin.svg" alt="ORIGIN: WHO I AM" width="100%"/>
 </p>
 
-I build Android apps and modern web experiences, from an encrypted safety vault in Kotlin to a 3D outfit recommender in Next.js. Right now I'm an app development intern, and I sharpen my fundamentals with DSA in C, one problem at a time.
+I build Android apps and modern web experiences, from an encrypted safety vault in Kotlin to a 3D outfit recommender in Next.js. I just finished a six-month internship on smart factory automation at Credence Consultants, and I sharpen my fundamentals with DSA in C, one problem at a time.
 
 | | |
 |---|---|
 | **Class** | Software Developer · Android & Web |
 | **Guild** | Information Technology, Vishwakarma Institute of Technology (VIT), Pune · 2025 – 2029 |
-| **Current quests** | App Development Intern @ Cresedence Consultancies · DSA in C |
+| **Current quests** | App Dev Co-Head @ AWS Student Builder Group, VIT Pune · DSA in C |
+| **Internship** | Smart Factory Automation @ Credence Consultants, Pune · Jun – Dec 2026 |
 | **Recent wins** | Internal SIH 2026 winners · Top 8 of 400+ teams at CodeRed CTF · Published patent application |
 | **Core CS** | Data Structures & Algorithms |
 | **Home** | Pune, India |
@@ -82,7 +83,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
   <img src="./assets/path.svg" alt="The path" width="100%"/>
 </p>
 
-- **CRESEDENCE CONSULTANCIES** · App Development Intern · Building apps as an app development intern.
+- **CREDENCE CONSULTANTS** · Intern · Smart Factory Automation · Six-month internship at a lean manufacturing consultancy, completed 24 December 2026.
 - **OCULAR BURNOUT DETECTOR** · Co-inventor · Indian patent application 202621087561 A · Blink-tracking eyewear with an infrared sensor, BLE and a web app that warns about eye strain.
 
 <p align="center">
