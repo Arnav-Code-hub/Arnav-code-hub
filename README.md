@@ -18,7 +18,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 |---|---|
 | **Class** | Software Developer · Android & Web |
 | **Guild** | Information Technology, Vishwakarma Institute of Technology (VIT), Pune · 2025 – 2029 |
-| **Current quests** | App Dev Co-Head @ AWS Student Builder Group, VIT Pune · DSA in C |
+| **Current quests** | App Dev Co-Head @ AWS Student Builder Group, VIT Pune · Industry Relations Secretary @ Abhivriddhi · DSA in C |
 | **Internship** | Smart Factory Automation @ Credence Consultants, Pune · Jun – Dec 2026 |
 | **Recent wins** | Internal SIH 2026 winners · Top 8 of 400+ teams at CodeRed CTF · Published patent application |
 | **Core CS** | Data Structures & Algorithms |
@@ -83,7 +83,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
   <img src="./assets/path.svg" alt="The path" width="100%"/>
 </p>
 
-- **CREDENCE CONSULTANTS** · Intern · Smart Factory Automation · Six-month internship at a lean manufacturing consultancy, completed 24 December 2026.
+- **CREDENCE CONSULTANTS** · Intern · Smart Factory Automation · Digitized factory-floor paperwork with a simple HTML app that stores its data in Excel.
 - **OCULAR BURNOUT DETECTOR** · Co-inventor · Indian patent application 202621087561 A · Blink-tracking eyewear with an infrared sensor, BLE and a web app that warns about eye strain.
 
 <p align="center">
@@ -95,7 +95,7 @@ I build Android apps and modern web experiences, from an encrypted safety vault 
 </p>
 
 - **HACKTOBER HACKDAYS** · Top 40 Finalist Team · SheBuilds · Reached the grand finale on 31 October 2026.
-- **WEBVERSE HACKATHON** · 2nd Place · Code Catalyst, MESCOE Pune · Placed second with Team Real Spidey on 19 September 2026.
+- **WEBVERSE HACKATHON** · 2nd Place · Code Catalyst, MESCOE Pune · Second in Human-Centric Innovation with Team Real Spidey; 580+ teams entered.
 - **INTERNAL SMART INDIA HACKATHON** · Winners · VIT Pune · Won the internal round with Team Admiral.
 - **CODERED 2026 CTF** · Top 8 of 400+ Teams · IEEE NITK · Capture the flag competition by CompSoc, IEEE NITK Student Branch.
 
